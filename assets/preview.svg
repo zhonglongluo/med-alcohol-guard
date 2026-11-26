@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#13161a"/>
+      <stop offset="100%" stop-color="#1b2128"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="560" rx="22" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1117" height="557" rx="20.5" fill="none" stroke="#2f3843" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="36" y="28" width="46" height="46" rx="12" fill="#2a2219" stroke="#e69f44" stroke-width="1.5"/>
+  <text x="59" y="59" text-anchor="middle" font-size="22" font-family="-apple-system, sans-serif">🚦</text>
+  <text x="96" y="49" fill="#eef1f4" font-size="23" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, sans-serif">Med × Alcohol Guard</text>
+  <text x="96" y="70" fill="#9aa5b1" font-size="13" font-family="-apple-system, BlinkMacSystemFont, sans-serif">Offline Medication–Alcohol Traffic-Light Checker · Multi-Drink BAC Estimator · Recovery Guide</text>
+  <rect x="868" y="34" width="96" height="34" rx="10" fill="#242b33" stroke="#2f3843"/>
+  <text x="916" y="56" text-anchor="middle" fill="#eef1f4" font-size="12.5" font-family="-apple-system, sans-serif">中 / EN</text>
+  <rect x="974" y="34" width="110" height="34" rx="10" fill="#242b33" stroke="#6ba898"/>
+  <text x="1029" y="56" text-anchor="middle" fill="#a9dfd0" font-size="12.5" font-weight="600" font-family="-apple-system, sans-serif">100% Offline</text>
+
+  <!-- Left Panel: Traffic Light -->
+  <rect x="36" y="96" width="530" height="428" rx="16" fill="#1c2127" stroke="#2f3843"/>
+  <text x="58" y="130" fill="#eef1f4" font-size="16" font-weight="700" font-family="-apple-system, sans-serif">1. Medication Interaction Traffic Light (26+ Meds)</text>
+  <rect x="58" y="146" width="486" height="36" rx="9" fill="#242b33" stroke="#37424f"/>
+  <text x="74" y="169" fill="#8b96a3" font-size="12.5" font-family="-apple-system, sans-serif">Search generic or brand: Cephalosporin, Ibuprofen, Tylenol, Methylphenidate...</text>
+
+  <!-- Verdict Banner -->
+  <rect x="58" y="196" width="486" height="72" rx="12" fill="#3a1f21" stroke="#d9534f" stroke-width="1.5"/>
+  <text x="76" y="222" fill="#ff9c98" font-size="14" font-weight="700" font-family="-apple-system, sans-serif">🔴 RED LIGHT — DO NOT DRINK ALCOHOL</text>
+  <text x="76" y="244" fill="#ffb8b5" font-size="12" font-family="-apple-system, sans-serif">Selected: Cephalosporin + Acetaminophen → Disulfiram &amp; Liver Toxicity Risk</text>
+  <text x="76" y="260" fill="#ffb8b5" font-size="11.5" font-family="-apple-system, sans-serif">Compound warning: Multiple high-risk medications selected.</text>
+
+  <!-- Sample Med Cards -->
+  <rect x="58" y="282" width="486" height="68" rx="10" fill="#242b33" stroke="#d9534f"/>
+  <text x="76" y="306" fill="#eef1f4" font-size="13.5" font-weight="600" font-family="-apple-system, sans-serif">☑ Cephalosporins (Cefoperazone / Ceftriaxone)</text>
+  <rect x="436" y="291" width="94" height="22" rx="11" fill="#3a1f21" stroke="#d9534f"/>
+  <text x="483" y="306" text-anchor="middle" fill="#ff9c98" font-size="11" font-weight="600" font-family="-apple-system, sans-serif">🔴 Danger</text>
+  <text x="76" y="328" fill="#9aa5b1" font-size="11.5" font-family="-apple-system, sans-serif">Wait ≥7 days after last dose. Inhibits ALDH → severe disulfiram-like reaction.</text>
+
+  <rect x="58" y="362" width="486" height="68" rx="10" fill="#242b33" stroke="#e69f44"/>
+  <text x="76" y="386" fill="#eef1f4" font-size="13.5" font-weight="600" font-family="-apple-system, sans-serif">☐ NSAIDs (Ibuprofen / Aspirin / Naproxen)</text>
+  <rect x="436" y="371" width="94" height="22" rx="11" fill="#392b18" stroke="#e69f44"/>
+  <text x="483" y="386" text-anchor="middle" fill="#ffd08a" font-size="11" font-weight="600" font-family="-apple-system, sans-serif">🟠 High Risk</text>
+  <text x="76" y="408" fill="#9aa5b1" font-size="11.5" font-family="-apple-system, sans-serif">Double gastric mucosa irritation; avoid taking ibuprofen for hangover headaches.</text>
+
+  <rect x="58" y="442" width="486" height="68" rx="10" fill="#242b33" stroke="#2f3843"/>
+  <text x="76" y="466" fill="#eef1f4" font-size="13.5" font-weight="600" font-family="-apple-system, sans-serif">☐ Methylphenidate / SSRIs / Beta-blockers / Metformin...</text>
+  <rect x="436" y="451" width="94" height="22" rx="11" fill="#213431" stroke="#6ba898"/>
+  <text x="483" y="466" text-anchor="middle" fill="#a9dfd0" font-size="11" font-weight="600" font-family="-apple-system, sans-serif">8 Categories</text>
+  <text x="76" y="488" fill="#9aa5b1" font-size="11.5" font-family="-apple-system, sans-serif">Covers Antibiotics, Painkillers, Sleep/Mood, ADHD, Cardio, Diabetes, GI &amp; OTC.</text>
+
+  <!-- Right Panel: BAC + Gut Care -->
+  <rect x="586" y="96" width="498" height="218" rx="16" fill="#1c2127" stroke="#2f3843"/>
+  <text x="608" y="130" fill="#eef1f4" font-size="16" font-weight="700" font-family="-apple-system, sans-serif">2. Multi-Drink Cumulative BAC &amp; Metabolism</text>
+  <rect x="608" y="148" width="142" height="68" rx="10" fill="#242b33" stroke="#2f3843"/>
+  <text x="679" y="180" text-anchor="middle" fill="#7db4a6" font-size="22" font-weight="700" font-family="-apple-system, sans-serif">28.2 g</text>
+  <text x="679" y="202" text-anchor="middle" fill="#9aa5b1" font-size="11.5" font-family="-apple-system, sans-serif">Total Pure Alcohol</text>
+
+  <rect x="764" y="148" width="142" height="68" rx="10" fill="#242b33" stroke="#2f3843"/>
+  <text x="835" y="180" text-anchor="middle" fill="#ffd08a" font-size="22" font-weight="700" font-family="-apple-system, sans-serif">~44 mg</text>
+  <text x="835" y="202" text-anchor="middle" fill="#9aa5b1" font-size="11.5" font-family="-apple-system, sans-serif">Est. Peak / 100ml</text>
+
+  <rect x="920" y="148" width="142" height="68" rx="10" fill="#242b33" stroke="#2f3843"/>
+  <text x="991" y="180" text-anchor="middle" fill="#7db4a6" font-size="22" font-weight="700" font-family="-apple-system, sans-serif">~3.5 h</text>
+  <text x="991" y="202" text-anchor="middle" fill="#9aa5b1" font-size="11.5" font-family="-apple-system, sans-serif">Est. Clear Time</text>
+
+  <rect x="608" y="232" width="454" height="62" rx="10" fill="#242b33" stroke="#2f3843"/>
+  <text x="624" y="256" fill="#eef1f4" font-size="12.5" font-weight="600" font-family="-apple-system, sans-serif">Session Log: 1× Craft IPA (330ml · 6.5%) + 1× Whisky (45ml · 43%)</text>
+  <text x="624" y="278" fill="#9aa5b1" font-size="11.5" font-family="-apple-system, sans-serif">WHO Standard Units: 2.8 · Educational reference only — never drive after drinking.</text>
+
+  <!-- Right Bottom: Gut & Recovery -->
+  <rect x="586" y="330" width="498" height="194" rx="16" fill="#1c2127" stroke="#2f3843"/>
+  <text x="608" y="364" fill="#eef1f4" font-size="16" font-weight="700" font-family="-apple-system, sans-serif">3. Pre / Post-Drinking Stomach &amp; Recovery Guide</text>
+  <text x="608" y="394" fill="#a9dfd0" font-size="12.5" font-family="-apple-system, sans-serif">✓ [Before] Protein + complex carbs 30 min prior — never drink on empty stomach</text>
+  <text x="608" y="420" fill="#a9dfd0" font-size="12.5" font-family="-apple-system, sans-serif">✓ [During] 1:1 warm water pacing; avoid mixing with carbonated mixers</text>
+  <text x="608" y="446" fill="#ff9c98" font-size="12.5" font-family="-apple-system, sans-serif">✕ [Avoid] No Acetaminophen / Ibuprofen for hangover; no strong tea or ice water</text>
+  <text x="608" y="472" fill="#a9dfd0" font-size="12.5" font-family="-apple-system, sans-serif">✓ [Next Day] Electrolytes + warm bland food (oats/congee/eggs); skip empty coffee</text>
+  <text x="608" y="502" fill="#8b96a3" font-size="11.5" font-family="-apple-system, sans-serif">Zero Dependencies · Zero Tracking · MIT License · Community-Extensible Med DB</text>
+</svg>
