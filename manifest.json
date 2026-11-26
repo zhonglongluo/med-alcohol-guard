@@ -1,0 +1,16 @@
+{
+  "name": "Med × Alcohol Guard",
+  "short_name": "MedGuard",
+  "description": "Offline medication-alcohol interaction traffic-light checker, multi-drink BAC estimator, and stomach recovery checklist.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#13161a",
+  "theme_color": "#1c2127",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
